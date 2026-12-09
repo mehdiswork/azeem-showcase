@@ -1,0 +1,11 @@
+node_modules/
+.expo/
+dist/
+*.tsbuildinfo
+.env*
+*.pem
+*.key
+*.p8
+*.p12
+android/
+ios/

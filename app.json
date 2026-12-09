@@ -1,0 +1,33 @@
+{
+  "expo": {
+    "name": "Azeem Showcase",
+    "slug": "azeem-showcase",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/showcase-icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/showcase-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/showcase-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/showcase-icon.png"
+    },
+    "plugins": [
+      "expo-font"
+    ]
+  }
+}
